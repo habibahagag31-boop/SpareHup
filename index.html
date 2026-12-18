@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Home</title>
+    <link rel="icon" href="./icon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="./index.html" class="logo">
+                <i class="fa-solid fa-gear logo-icon"></i>
+                <span>SpareHub</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="./index.html" class="nav-link active">Home</a>
+                <a href="./browse parts.html" class="nav-link">Browse Parts</a>
+                <a href="./suppliers.html" class="nav-link">Suppliers</a>
+                <a href="./request.html" class="nav-link">Post a Request</a>
+                <a href="./suppliershup.html" class="nav-link nav-pill">+ Supplier Hub</a>
+                <!-- <button type="button" class="btn btn-outline" id="themeToggle">Dark Mode</button> -->
+
+                <div class="nav-auth">
+                    <i class="fa-regular fa-user user-icon"></i>
+                    <a href="./login.html" class="btn btn-outline">Login</a>
+                    <a href="./signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="eyebrow">INDUSTRIAL SPARE PARTS MARKETPLACE</span>
+                    <h1>Find the Right Spare Parts for Your Factory</h1>
+                    <p>Connect with trusted suppliers and keep your production running smoothly</p>
+
+                    <form class="search-pill" id="heroSearchForm">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="heroSearchInput" placeholder="search for spare parts..."
+                            aria-label="Search for spare parts" />
+                        <a href="./browse parts.html" type="submit" class="btn btn-primary search-btn">Browse Parts &rarr;</a>
+                    </form>
+
+                    <a href="#post-request" class="btn btn-light-pill">Post a Request &nearr;</a>
+                </div>
+
+                <div class="hero-image-card">
+                    <img src="./Screenshot_20261211-191013.png"
+                        alt="Industrial gears and bearings" />
+                    <div class="image-card-caption">
+                        <span>INDUSTRIAL SOURCING</span>
+                        <span>B2B MARKETPLACE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="badges-section">
+            <div class="container badges-row">
+                <span class="tag tag-gray">0 EGP Upfront Subscription</span>
+                <span class="tag tag-green">5% Commission on Completed Deals</span>
+            </div>
+        </section>
+
+
+        <!-- <section class="section">
+            <div class="container">
+                <span class="eyebrow">SHOP BY INDUSTRY</span>
+                <h2 class="section-title">Built for your sector</h2>
+
+                <div class="sectors-grid">
+                    <a href="#textiles" class="sector-card">
+                        <i class="fa-solid fa-scissors"></i>
+                        <span>Textiles</span>
+                    </a>
+                    <a href="#plastics" class="sector-card">
+                        <i class="fa-solid fa-recycle"></i>
+                        <span>Plastics</span>
+                    </a>
+                    <a href="#paints" class="sector-card">
+                        <i class="fa-solid fa-paint-roller"></i>
+                        <span>Paints</span>
+                    </a>
+                    <a href="#oils" class="sector-card">
+                        <i class="fa-solid fa-droplet"></i>
+                        <span>Oils</span>
+                    </a>
+                    <a href="#glass" class="sector-card">
+                        <i class="fa-solid fa-wine-glass"></i>
+                        <span>Glass</span>
+                    </a>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Popular Spare Parts -->
+        <section class="section section-alt" id="browse">
+            <div class="container">
+                <span class="eyebrow">IN THE MARKETPLACE</span>
+                <h2 class="section-title">Popular spare parts</h2>
+                <p class="section-subtitle">Browse commonly sourced parts from the catalog.</p>
+
+                <div class="parts-grid">
+                    <!-- Card 1 -->
+                    <article class="part-card">
+                        <div class="part-img">
+                            <img src="./ballbearing.webp" alt="Ball Bearings" />
+                        </div>
+                        <div class="part-body">
+                            <span class="part-category">TEXTILES</span>
+                            <h3>Ball Bearings</h3>
+                            <p class="part-code">#1A2D61</p>
+                            <p class="part-price">2,150 EGP</p>
+                            <a href="#part-details" class="btn btn-card">View part &nearr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="part-card">
+                        <div class="part-img">
+                            <img src="./Industrial Gears.webp" alt="Industrial Gears" />
+                        </div>
+                        <div class="part-body">
+                            <span class="part-category">PLASTICS</span>
+                            <h3>Industrial Gears</h3>
+                            <p class="part-code">#188C91</p>
+                            <p class="part-price">1,500 EGP</p>
+                            <a href="#suppliers" class="btn btn-card">Find supplier &nearr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="part-card">
+                        <div class="part-img">
+                            <img src="./ElectricMotor.webp" alt="Electric Motor" />
+                        </div>
+                        <div class="part-body">
+                            <span class="part-category">GLASS</span>
+                            <h3>Electric Motor</h3>
+                            <p class="part-code">#18D91</p>
+                            <p class="part-price">3,000 EGP</p>
+                            <a href="suppliers.html" class="btn btn-card">Find supplier &nearr;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="view-all-wrap">
+                    <a href="./browse parts.html" class="btn btn-light-pill">View all parts &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section" id="post-request">
+            <div class="container">
+                <div class="cta-banner">
+                    <div class="cta-text">
+                        <span class="cta-eyebrow">REVERSE REQUESTS</span>
+                        <h2>Can't find the part you need?</h2>
+                        <p>Post your specs once. Matching suppliers can send you competing quotes.</p>
+                    </div>
+                    <a href="request.html" class="btn btn-amber">Post a Request &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>SpareHub</span>
+                </div>
+                <p>Connecting Factories with the Right Suppliers</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <span class="footer-divider">|</span>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Browse Spare Parts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./browse.css" />
+    <link rel="icon" href="./icon.jpg" />
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-gear logo-icon"></i>
+                <span>SpareHub</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="browse parts.html" class="nav-link active">Browse Parts</a>
+                <a href="suppliers.html" class="nav-link">Suppliers</a>
+                <a href="request.html" class="nav-link">Post a Request</a>
+                <a href="suppliershup.html" class="nav-link nav-pill">+ Supplier Hub</a>
+
+                <div class="nav-auth">
+                    <i class="fa-regular fa-user user-icon"></i>
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-top">
+            <div class="container">
+                <span class="eyebrow">FACTORY MODE / CATALOG</span>
+                <h1>Browse spare parts</h1>
+                <p class="subtitle">Find the right spare parts for your factory.</p>
+
+                <div class="search-bar-row">
+                    <form class="search-pill" id="catalogSearchForm">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="catalogSearchInput" placeholder="Ball Bearings · #1A2D61"
+                            aria-label="Search spare parts" />
+                        <button type="submit" class="btn btn-primary search-btn">View result &rarr;</button>
+                    </form>
+
+                    <a href="./request.html" class="btn btn-light-pill">Can't find a part? Post a request</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header-row">
+                    <h2>Available parts</h2>
+                    <span class="listings-badge" id="listingsCount">6 listings</span>
+                </div>
+
+                <div class="parts-grid" id="partsGrid">
+                </div>
+
+                <div class="cta-banner">
+                    <div class="cta-text">
+                        <span class="cta-eyebrow">REVERSE REQUESTS</span>
+                        <h2>Can't find the part you need?</h2>
+                        <p>Post your specs once. Matching suppliers can send you competing quotes.</p>
+                    </div>
+                    <a href="request.html" class="btn btn-amber">Post a Request &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>SpareHub</span>
+                </div>
+                <p>Connecting Factories with the Right Suppliers</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <span class="footer-divider">|</span>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./browes.js"></script>
+</body>
+
+</html>

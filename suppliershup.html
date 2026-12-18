@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Supplier Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./suppliershup.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-gear logo-icon"></i>
+                <span>SpareHub</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="./browse parts.html" class="nav-link">Browse Parts</a>
+                <a href="suppliers.html" class="nav-link">Suppliers</a>
+                <a href="./request.html" class="nav-link">Post a Request</a>
+                <a href="./suppliershup.html" class="nav-link nav-pill active">+ Supplier Hub</a>
+                <div class="nav-auth">
+                    <i class="fa-regular fa-user user-icon"></i>
+                    <a href="./login.html" class="btn btn-outline">Login</a>
+                    <a href="./signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <div class="page-head">
+            <span class="eyebrow">SUPPLIER MODE / OPEN REQUESTS</span>
+            <h1>Supplier Hub</h1>
+            <p>Review incoming factory requests and submit competitive quotes.</p>
+        </div>
+
+        <div class="requests-grid" id="requestsGrid">
+            <article class="request-card">
+                <span class="badge-open">Open</span>
+                <h2>Hydraulic solenoid valve</h2>
+                <p class="meta">HV-7894-B · 2 units · El-Mahalla El-Kubra</p>
+                <p class="specs">24 V DC, 1/2-inch port, high-temperature seal.</p>
+                <a href="./submitquote.html" class="btn btn-primary">Review &amp; Quote &rarr;</a>
+            </article>
+        </div>
+    </main>
+
+    <script src="./suppliershup.js"></script>
+</body>
+
+</html>

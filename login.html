@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./login.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="./login.html" class="logo">
+                <i class="fa-solid fa-gear"></i>
+                <span>SpareHub</span>
+            </a>
+            <button type="button" class="btn btn-outline" id="themeToggle">Dark Mode</button>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <section class="auth-card">
+            <span class="eyebrow">SPAREHUB ACCESS</span>
+            <h1>Login</h1>
+            <p class="subtitle">Choose whether you are entering as a factory or a supplier.</p>
+
+            <div class="role-group" role="group" aria-label="Account role">
+                <button type="button" class="role-btn active" data-role="factory">
+                    <i class="fa-solid fa-industry"></i>
+                    <span>Factory (مصنع)</span>
+                </button>
+                <button type="button" class="role-btn" data-role="supplier">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span>Supplier (مورد)</span>
+                </button>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Work Email</label>
+                    <input type="email" id="email" required placeholder="name@company.com" />
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter password" />
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="submitBtn">Continue as Factory</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="./login.js"></script>
+</body>
+
+</html>

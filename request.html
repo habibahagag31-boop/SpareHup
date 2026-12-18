@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Post a Reverse Request</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./request.css" />
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="./index.html" class="logo">
+                <i class="fa-solid fa-gear logo-icon"></i>
+                <span>SpareHub</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="./index.html" class="nav-link">Home</a>
+                <a href="./browse parts.html" class="nav-link">Browse Parts</a>
+                <a href="./suppliers.html" class="nav-link">Suppliers</a>
+                <a href="./request.html" class="nav-link active">Post a Request</a>
+                <a href="./suppliershup.html" class="nav-link nav-pill">+ Supplier Hub</a>
+
+                <div class="nav-auth">
+                    <i class="fa-regular fa-user user-icon"></i>
+                    <a href="./login.html" class="btn btn-outline">Login</a>
+                    <a href="./signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-top">
+            <div class="container">
+                <span class="eyebrow">FACTORY MODE / REVERSE REQUEST</span>
+                <h1>Post a Reverse Request for Missing Parts</h1>
+                <p class="subtitle">Submit technical specs and a photo of your urgent spare part. Matching suppliers can
+                    send competing quotes.</p>
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container request-layout">
+                <div class="form-card">
+                    <h2>New Reverse Request Details</h2>
+                    <span class="demo-badge">DEMO &middot; SAMPLE REQUEST</span>
+
+                    <form id="reverseRequestForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="partName">Part name *</label>
+                                <input type="text" id="partName" placeholder="Hydraulic solenoid valve" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="partNumber">Part number / code</label>
+                                <input type="text" id="partNumber" placeholder="HV-7894-B" />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="machineType">Machine type &amp; model *</label>
+                                <input type="text" id="machineType" placeholder="Plastic extruder" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="quantity">Quantity needed *</label>
+                                <input type="text" id="quantity" placeholder="2 units" required />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="specs">Technical specs *</label>
+                            <textarea id="specs" rows="3" required
+                                placeholder="24 V DC, 1/2-inch port, high-temperature seal. New or certified replacement."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="urgency">Urgency level</label>
+                                <input type="text" id="urgency"
+                                    placeholder="Critical &middot; production line stopped" />
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Factory location</label>
+                                <input type="text" id="location" placeholder="El-Mahalla El-Kubra Industrial Zone" />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="partPhoto">Part photo · optional</label>
+                            <div class="custom-upload-row">
+                                <label for="partPhoto" class="upload-btn">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span>Choose Photo</span>
+                                </label>
+                                <span class="file-status-text" id="photoFileName">No photo selected</span>
+                                <input type="file" id="partPhoto" accept="image/png, image/jpeg" class="sr-only-file" />
+                            </div>
+                            <p class="field-hint">A clear JPG or PNG helps suppliers match the exact model.</p>
+                            <div class="photo-preview-box hidden" id="photoPreviewBox">
+                                <img id="photoPreviewImg" src="" alt="Selected part preview" />
+                                <span id="photoPreviewCaption"></span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Submit Request</button>
+                    </form>
+
+                </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>SpareHub</span>
+                </div>
+                <p>Connecting Factories with the Right Suppliers</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="./about.html">About</a>
+                <span class="footer-divider">|</span>
+                <a href="./contact.html">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="request.js"></script>
+</body>
+
+</html>

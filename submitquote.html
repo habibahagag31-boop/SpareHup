@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Submit Quote</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./submitquote.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-gear"></i>
+                <span>SpareHub</span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html" class="nav-link">Home</a>
+                <a href="./suppliershup.html" class="nav-link active">+ Supplier Hub</a>
+                <button type="button" class="btn btn-outline" id="themeToggle">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <section class="quote-card">
+            <span class="eyebrow">SUPPLIER QUOTE</span>
+            <h1>Submit a Quote</h1>
+            <p id="requestSummary" class="summary">Hydraulic solenoid valve · 2 units · El-Mahalla El-Kubra</p>
+
+            <form id="quoteForm">
+                <div class="form-group">
+                    <label for="unitPrice">Unit Price (EGP)</label>
+                    <input type="number" id="unitPrice" min="1" required placeholder="e.g. 2400" />
+                </div>
+
+                <div class="form-group">
+                    <label for="deliveryDays">Delivery Time (Days)</label>
+                    <input type="number" id="deliveryDays" min="1" required placeholder="e.g. 5" />
+                </div>
+
+                <div class="form-group">
+                    <label for="quoteNotes">Notes &amp; Condition</label>
+                    <textarea id="quoteNotes" rows="3" placeholder="New OEM part, invoice included..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Quote</button>
+            </form>
+
+            <p id="quoteStatus" class="status-msg" hidden></p>
+        </section>
+    </main>
+
+    <script src="./submitquote.js"></script>
+</body>
+
+</html>

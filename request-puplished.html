@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpareHub | Request Published</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./requestpuplished.css" />
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-gear logo-icon"></i>
+                <span>SpareHub</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="browse.html" class="nav-link">Browse Parts</a>
+                <a href="suppliers.html" class="nav-link">Suppliers</a>
+                <a href="./request.html" class="nav-link active">Post a Request</a>
+                <a href="./suppliershup.html" class="nav-link nav-pill">+ Supplier Hub</a>
+
+                <div class="nav-auth">
+                    <i class="fa-regular fa-user user-icon"></i>
+                    <a href="./login.html" class="btn btn-outline">Login</a>
+                    <a href="./signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="container">
+            <section class="confirmation-card">
+                <span class="status-badge">&#10003; Open</span>
+                <span class="eyebrow">FACTORY MODE / SH-0248</span>
+
+                <h1>Request published</h1>
+                <p class="subtitle">Your request is visible to matching suppliers in this prototype.</p>
+
+                <div class="summary-box">
+                    <h2 id="summaryTitle">Hydraulic solenoid valve</h2>
+                    <p id="summaryMeta">HV-7894-B &middot; 2 units &middot; El-Mahalla El-Kubra</p>
+                </div>
+
+                <div class="action-row">
+                    <a href="./suppliershup.html" class="btn btn-primary">View request in Supplier Hub &rarr;</a>
+                    <a href="./index.html" class="btn btn-light-pill">Back to Home</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>SpareHub</span>
+                </div>
+                <p>Connecting Factories with the Right Suppliers</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="./about.html">About</a>
+                <span class="footer-divider">|</span>
+                <a href="./contact.html">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./request-puplished.js"></script>
+</body>
+
+</html>
